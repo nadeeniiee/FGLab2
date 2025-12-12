@@ -1,12 +1,22 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [CommonModule, FormsModule], 
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('FGLab2');
+export class AppComponent {
+  recipeName: string = "";
+  orders: number | null = null;
+  mainIngredients: string = "";
+
+  updateRecipe(newName: string, newOrders: string, newIngredients: string) {
+    this.recipeName = newName;
+    this.orders = Number(newOrders);
+    this.mainIngredients = newIngredients;
+  }
 }

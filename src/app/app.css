@@ -1,0 +1,62 @@
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.order-card {
+  border: 3px Solid rgb(255, 137, 115);
+  background: rgb(255, 245, 238);
+  padding: 20px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 350px;
+  text-align: center;
+}
+
+.order-card h1 {
+  margin-bottom: 15px;
+  color: rgb(255, 137, 115);;
+}
+
+.order-card p {
+  margin: 5px 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: rgb(29, 29, 29);
+  text-align: left;
+}
+
+.order-card input[type="text"],
+.order-card input[type="number"] {
+  width: 100%;
+  padding: 8px 10px;
+  margin: 6px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.order-card button {
+  background: #ff7043;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.press{
+  width: 100%;
+  text-align: left;
+}
+
+.order-card button:hover {
+  background: #e64a19;
+}
